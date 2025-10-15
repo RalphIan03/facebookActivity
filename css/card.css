@@ -1,0 +1,48 @@
+body {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 2% 10%;
+}
+
+.title h1 {
+    text-align: center;
+}
+
+.cards {
+    text-align: center;
+}
+
+.cards div {
+    display: inline-block;
+    max-width: 300px;
+    overflow: hidden;
+    padding: 10px 10px;
+    border-radius: 10px;
+    margin-right: 20px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.cards div img {
+    max-width: 300px;
+    max-height: 150px;
+}
+
+.cards div p {
+    text-align: justify;
+}
+
+.card1 {
+    border: 3px solid rgba(0, 148, 141, 0.548);
+}
+
+.card2{
+    border: 3px solid green;
+}
+
+.card3{
+    border: 3px solid purple;
+}
+
+.card4{
+    border: 3px solid black;
+}

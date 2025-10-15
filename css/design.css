@@ -1,0 +1,40 @@
+* {
+    color: blue;
+    margin: 10px;
+    font: 14px tahoma;
+}
+
+.logincontainer{
+    border: 5px black solid;
+}
+
+.logincontainer label{
+    font-size: 10px;
+    color: black;
+}
+
+.logincontainer select{
+    color: rgb(255, 104, 104);
+}
+
+.logincontainer input{
+    color: black;
+}
+
+
+.logincontainer h1{
+    background-color: blue;
+    color: white;
+    text-align: center;
+}
+
+.button1{
+    background-color: rgb(112, 255, 112);
+    color: white;
+}
+
+.button2{
+    background-color: rgb(255, 90, 90);
+    color: white;
+}
+

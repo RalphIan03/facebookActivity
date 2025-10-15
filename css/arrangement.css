@@ -1,0 +1,46 @@
+
+body{
+    display: block;
+}
+.div1 {
+    background-color: green;
+}
+
+.div2 {
+    background-color: yellow;
+}
+
+.div3 {
+    background-color: red;
+}
+
+.div4 {
+    background-color: purple;
+}
+
+.maincontainer {
+    width: 100px;
+    display: flex;
+}
+
+.anothercontainer{
+    /* margin: 50%; */
+    display: flex;
+}
+
+.anothercontainer div{
+    margin: 50px;
+}
+
+/* .morecontainers{
+    display: inline;
+} */
+
+.morecontainers div{
+    margin-right: 10px;
+    margin-top: 10px;
+    padding: 20px;
+    background-color: rgba(0, 0, 255, 0.279);
+    display: inline-block;
+    width: 200px;
+}

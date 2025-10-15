@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <div>
+        <h1>This is a head</h1>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Eligendi et assumenda unde quas animi, nemo omnis
+            mollitia a recusandae, ipsa, autem deserunt necessitatibus quasi? Inventore nam quaerat sed maiores
+            architecto.</p>
+    </div>
+    <div>
+        <img class="chaffimg" id="chaffid" src="chafff.png" alt="" height="200px">
+         <button onclick="changePic()">Transform</button>
+    </div>
+    <div>
+        <h1>Value</h1>
+        <h1>Value 2</h1>
+    </div>
+    <button onclick="changeTitle()">Click me</button>
+    <script>
+        function changeTitle() {
+            var tag = document.body.children[0].children[1];
+            tag.innerHTML = "Change";
+        }
+
+        function changePic(){
+            var tag = document.querySelector("#chaffid");
+            // console.log(tag);
+            tag.setAttribute("src", "https://upload.wikimedia.org/wikipedia/commons/f/f8/Daniel_Padilla_at_Celebrate_Mega_in_Iceland_2016_%286%29.jpg");
+
+        }
+    </script>
+
+</body>
+
+</html>

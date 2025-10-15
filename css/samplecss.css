@@ -1,0 +1,69 @@
+body{
+    color: white;
+    /* background-image: url("https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2907810/56ee0eff2ca168a1b63393d3467a0b66a244746a/capsule_616x353.jpg?t=1748811257"); */
+    background-repeat:space;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 20px;
+    font-style: italic;
+    display: inline-block;
+
+}
+
+h1{
+    color: pink;
+    cursor:progress;
+}
+
+.div1{
+    border-left: blue 10px dotted;
+    border-top: red 10px dashed;
+    border-right: green 10px solid;
+    background-color: aquamarine;
+    padding: 100px;
+    margin: 50px 100px 200px 300px;
+    height: 1000px;
+    box-shadow: 10px 10px 100px black;
+    overflow: hidden;
+}
+
+.div2{
+    border-left: yellow 10px dotted;
+    border-top: pink 10px dashed;
+    border-right: violet 10px solid;
+    background-color: black;
+    padding: 100px;
+    margin: 50px 100px 200px 300px;
+    height: 1000px;
+    box-shadow: 10px 10px 100px black;
+    overflow: hidden;
+}
+
+.div2 h1{
+    color: purple;
+}
+
+.div2 div h1{
+    color: yellow;
+}
+
+#h3ko{
+    color: green;
+}
+
+h1:hover{
+    color: blue;
+    border: 10px blue solid;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: yellow;
+}
+
+img{
+    height: 1000px;
+    width: 1000px;
+}
+
+p{
+    text-align: justify;
+    box-shadow: 10px 10px 5px black;
+    cursor:grab;
+}

@@ -1,0 +1,109 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 100px;
+}
+
+.main {
+    padding-top: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.logofb {
+    height: 150px;
+}
+
+.logincard {
+    width: 80%;
+    max-width: 80%;
+    border-radius: 6px;
+    padding: 15px;
+    display: block;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+.main div h1 {
+    color: #0866ff;
+    font-size: 10vh;
+    margin: 0;
+}
+
+.titles {
+    max-width: 40%;
+    padding-top: 60px;
+    padding-right: 30px;
+    padding-left: 100px;
+}
+
+.main div h3 {
+    font-weight: 500;
+    margin: 0;
+}
+
+.logincard input {
+    padding: 15px 10px;
+    width: 100%;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    border: 1px rgb(205, 205, 205) solid;
+    font-size: 12px;
+    box-sizing: border-box;
+
+}
+
+.logincard .buttons {
+    width: 100%;
+    align-items: center;
+    text-align: center;
+}
+
+.logincard .create {
+    width: 60%;
+    align-items: center;
+    text-align: center;
+    background-color: #42b72a;
+    border-radius: 6px;
+    border: none;
+    color: white;
+    padding: 10px;
+    font-weight: 700;
+    font-size: 12px;
+}
+
+.buttons button {
+    padding-bottom: 30px;
+    font-weight: 700;
+    margin-bottom: 5px;
+    padding: 10px;
+    width: 100%;
+    font-size: 15px;
+    color: white;
+    border-radius: 5px;
+    border: 0;
+    background-color: #0866ff;
+}
+
+.buttons a {
+    text-decoration: none;
+    font-size: 12px;
+    color: #0866ff;
+    margin-bottom: 100px;
+}
+
+.logincard hr {
+    margin: 20px 20px;
+}
+
+
+.note {
+    overflow: hidden;
+    width: 100%;
+    font-size: 12px;
+    text-align: left;
+    padding-top: 15px;
+    padding-left: 40px;
+}
+
+.note span{
+    font-weight: bold;
+}
