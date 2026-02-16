@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <link rel="stylesheet" href="/css/facebook.css">
+    <link rel="stylesheet" href="css/facebook.css">
 </head>
 
 <body>
@@ -20,10 +20,11 @@
                 <input id="password" type="password" placeholder="Password">
 
                 <div class="buttons">
-                    <button class="login" onclick="loginfunction()" >Login</button><br>
+                    <button class="login" onclick="loginfunction()">Login</button><br>
                     <a href="">Forgot password?</a>
                     <hr>
-                    <button class="create" onclick="changeLocation()">Create New Account</button>
+
+                    <a href="pages/createnewpage.php" class="create" target="_blank">Create New Account</a>
                 </div>
 
             </div>
@@ -32,6 +33,5 @@
     </div>
 </body>
 
-   <script src="/javascript/facebook.js"></script>
 
 </html>

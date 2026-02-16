@@ -7,6 +7,12 @@ body {
     padding-top: 20px;
     display: flex;
     justify-content: center;
+    gap: 40px;
+}
+
+.loginmain{
+  width: 400px;         /* Facebook-like width */
+  flex: 0 0 400px;      /* don't grow/shrink */
 }
 
 .logofb {
@@ -29,7 +35,8 @@ body {
 }
 
 .titles {
-    max-width: 40%;
+    width: 40%;
+    max-width: 60%;
     padding-top: 60px;
     padding-right: 30px;
     padding-left: 100px;
@@ -51,6 +58,25 @@ body {
 
 }
 
+.logincard select {
+    padding: 15px 10px;
+    width: 100%;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    border: 1px rgb(205, 205, 205) solid;
+    font-size: 12px;
+    box-sizing: border-box;
+
+}
+
+
+.logincard .a {
+    width: 100%;
+    align-items: center;
+    text-align: center;
+}
+
+
 .logincard .buttons {
     width: 100%;
     align-items: center;
@@ -58,6 +84,21 @@ body {
 }
 
 .logincard .create {
+    cursor: pointer;
+    width: 60%;
+    align-items: center;
+    text-align: center;
+    background-color: #42b72a;
+    border-radius: 6px;
+    border: none;
+    color: white;
+    padding: 10px;
+    font-weight: 700;
+    font-size: 12px;
+}
+
+form .createaccount {
+    cursor: pointer;
     width: 60%;
     align-items: center;
     text-align: center;
